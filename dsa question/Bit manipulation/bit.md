@@ -243,6 +243,26 @@ def isPowerOfTwo(n):    return n > 0 and (n & (n - 1)) == 0
 def countBits(n):    count = 0    while n > 0:        n = n & (n - 1)        count += 1    return count
 ```
 
+Bitwise NOT (~)
+- Flips every bit: 0 → 1 and 1 → 0.
+- Formula: ~n = -(n + 1)
+n = 5print(~n)  # -6
+
+
+
+Binary representation (8-bit):
+ 5 = 00000101
+~5 = 11111010 = -6
+
+
+Flip only existing bits (Binary Complement):
+n = 5mask = (1 << n.bit_length()) - 1print(n ^ mask)  # 2
+
+
+
+101 → 010 = 2
+
+
 ## **8. LeetCode Practice Questions**
 
 | No. | Question            | Difficulty |
